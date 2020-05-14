@@ -3,13 +3,21 @@ https://www.macworld.com/article/2080814/master-the-command-line-copying-and-mov
 https://github.com/onyxfish/command-line-tutorial/blob/master/README.md
 
 Print out 'Hello World!' = echo 'Hello World!'
+
 See where you are = pwd
+
 Print out all the files that are in = ls
+
 Add a file = touch 
+
 Add a directory = mkdir 
+
 Enter a directory = cd
+
 Exit directory = cd ..
+
 Delete file = rm
+
 Delete directory = rm -r
 
 
