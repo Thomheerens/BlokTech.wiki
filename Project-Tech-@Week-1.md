@@ -54,3 +54,125 @@ Er is een onderdeel "ontdekken" op de app zelf, waarin je verschillende zoekterm
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/96ef5c39-53bd-4712-a757-512c2f6bfed7/IMG_9129.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200514%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200514T135244Z&X-Amz-Expires=86400&X-Amz-Signature=7623e5284cb568fb3664adc404bb07b27e197e213a386c6742d7225093c874f7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22IMG_9129.jpg%22)
 
+### User actions
+
+Dit zijn alle acties die je kan verrichten in de app Tinder
+
+- Registreren via: Telefoonnummer of Facebook.
+- Profiel opzetten
+- Zoekfilters
+- Upgraden versie
+- Info bewerken
+- Swipen (zoeken)
+- Zien wie jou leuk vindt + 10 top picks
+- Berichten sturen
+- Berichten krijgen
+- Social media details sturen
+- Gifs sturen
+- Nummers zoeken
+- Profiel delen
+- Profiel rapporteren
+- Up to date met matches
+
+### Playful user interactions
+
+Alle playful interactions die tinder heeft, moet je een upgraded profiel hebben.
+
+- Super like
+- Een rewind (Like of dislike terug draaien)
+- Giffies
+
+### Whats good about tinder?
+
+- Tinder geeft je veel tips om je profiel beter naar voren te laten komen.
+- Verificatie om te weten of de persoon echt is. (doormiddel van een blauw vinkje)
+- Laat je matches op een rij zien.
+
+## Bumble
+
+### User search
+
+- Man zoekt vrouw
+- Man zoekt man
+- Vrouw zoekt man
+- Vrouw zoekt vrouw
+
+Ook geeft Bumble je in het begin de optie om te kiezen welke modus je wilt gaan zoeken naar een date.
+
+- Date: "Maak contact met bijzondere, zelfbewuste mensen"
+- Bff" "Vind nieuwe vrienden in iedere levensfase"
+- Bizz: "De nieuwe manier om te netwerken"
+
+Bij instellingen worden de filters weergeven waarop je zoekt. Dit kan beter gedaan worden in de filter functie en niet bij instellingen, dat is niet logisch.
+
+Je kan hier switchen op je modus en je zoekresultaten in vrouwen mannen of beide. Ook kan je zoeken op leeftijd en afstand. 
+
+Bumble geeft je wel de optie om op verschillende gedetailleerde extra zoekfilters te zoeken.
+
+### User actions
+
+Dit zijn alle acties die je kan verrichten in de app Bumble
+
+- Registreren via: Telefoonnummer, Facebook of apple.
+- Profiel opzetten
+- Zoekfilters
+- Upgraden versie (Spotlight)
+- Info bewerken
+- Swipen (zoeken)
+- Zien wie jou leuk vindt
+- Berichten ontvangen van vrouwen
+- Berichten sturen zodra je een bericht hebt ontvangen
+- Je kunt Bumble boost kopen, waardoor je meer kan swipen en eigenlijk dezelfde functies zoals bij tinder
+- Profiel rapporteren
+
+### Playful user interactions
+
+Naast wat tinder eigenlijk allemaal heeft voor playful user interactions, veranderd Bumble daar niet veel vandaan.
+
+- Het enige is dan dat vrouwen de eerste stap moeten zetten
+
+### Whats good about Bumble?
+
+Wat je heel vaak hoort op apps is dat mannen vaak de eerste stap moeten zetten en vaak worden afgewezen. Bij Bumble moeten de vrouwen de eerste stap zetten, om een conversatie te starten
+
+Dit is ook om te voorkomen dat de vrouwen te veel ongepaste berichten krijgen.
+
+## Happn
+
+### User search
+
+- Man zoekt vrouw
+- Man zoekt man
+- Vrouw zoekt man
+- Vrouw zoekt vrouw
+
+Happn is een app die mensen probeert samen te brengen door de locatie. Zodra je langs iemand bent gereden of misschien bent tegengekomen zonder dat te weten. Kan je
+
+Wat ik heb gemerkt is dat alle datingapps een upgrade versie hebben. Dit is natuurlijk hardstikke slim om extra geld binnen te halen, maar kan er ook voor zorgen dat veel mensen afhaken.
+
+### User actions
+
+Dit zijn alle acties die je kan verrichten in de app happn
+
+- Registreren via: Telefoonnummer, Facebook of apple.
+- Profiel word automatisch opgezet uit je inlogoptie
+- Zoekfilters
+- Upgraden versie (happn premium)
+- Info bewerken
+- Liken of niet liken (geen swipe functie)
+- Zien wie jou leuk vindt (alleen bij happn premium)
+- Berichten ontvangen
+- Berichten sturen
+- Je kunt bij happn jezelf op onzichtbaar zetten, dit kan hier omdat het volledig is gebaseerd op je locatie.
+- Profiel rapporteren
+- Je crush annuleren
+
+### Playful user interactions
+
+Naast wat tinder eigenlijk allemaal heeft voor playful user interactions, veranderd happn daar niet veel vandaan.
+
+- De kaart waar je mensen kan vinden die bij jou in de buurt zijn geweest, dit kan misschien tot een match uitlopen.
+
+### Whats good about happn?
+
+Je kunt bij happn jezelf op onzichtbaar zetten, dit kan hier omdat het volledig is gebaseerd op je locatie.
