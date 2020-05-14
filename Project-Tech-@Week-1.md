@@ -52,5 +52,5 @@ De manier waarop je als gebruiker hier je doel zoekt, gaat doormiddel van het sw
 
 Er is een onderdeel "ontdekken" op de app zelf, waarin je verschillende zoektermen kan aanpassen. Zie hieronder:
 
-
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/96ef5c39-53bd-4712-a757-512c2f6bfed7/IMG_9129.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200514%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200514T135244Z&X-Amz-Expires=86400&X-Amz-Signature=7623e5284cb568fb3664adc404bb07b27e197e213a386c6742d7225093c874f7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22IMG_9129.jpg%22 | width=50)
 
