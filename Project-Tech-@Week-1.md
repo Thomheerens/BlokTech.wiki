@@ -176,3 +176,12 @@ Naast wat tinder eigenlijk allemaal heeft voor playful user interactions, verand
 ### Whats good about happn?
 
 Je kunt bij happn jezelf op onzichtbaar zetten, dit kan hier omdat het volledig is gebaseerd op je locatie.
+
+# Style guide
+
+Zelf heb ik besloten om een design file te maken en daar al mijn designs in te behouden. Je kunt die vinden via de link van Figma:
+
+https://www.figma.com/file/bxaKqugLY7fGGMdC8UNS2w/Vox-Dating-app?node-id=0%3A1
+
+Omdat ik denk dat dit waarschijnlijk niet genoeg is, zal ik hieronder een aantal screens laten zien.
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d76d72e5-9dab-43bb-8d4e-b6cfef472f26/Color_Palette.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200514%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200514T140053Z&X-Amz-Expires=86400&X-Amz-Signature=59309078bf788dffc0e3970c1bef44f388a6a50b8d31e1cccaeb31c351596d05&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Color_Palette.jpg%22)
