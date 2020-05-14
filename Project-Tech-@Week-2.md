@@ -23,3 +23,7 @@ Uiteindelijk wil je natuurlijk dat het op een echte match uitkomt. Misschien wil
 Dus ik ga een inlogfunctie maken waarbij je gelijk je profiel kunt opzetten. Dit doormiddel van spraakmemos kunnen toevoegen.
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b501aa6c-23c1-4c35-a645-c7b5caac0295/site.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200514%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200514T210352Z&X-Amz-Expires=86400&X-Amz-Signature=6eead0327847a83d844590d29f33fbddcb41f5b479cbef2048eedafccf66ce4f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22site.jpg%22)
+
+## Static web design
+
+https://thomheerens.github.io/BlokTech/ProjectTech/vox/index.html
